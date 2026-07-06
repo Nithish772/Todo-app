@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="JavaScript To-Do List Application">
+    <meta name="keywords" content="Todo, JavaScript, HTML, CSS, CRUD, LocalStorage">
+    <meta name="author" content="Nithish Kumar">
+
+    <title>To-Do List App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>📝 My To-Do List</h1>
+            <p>Manage your daily tasks efficiently</p>
+        </header>
+
+        <!-- Add Task -->
+        <section class="add-task">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                aria-label="Task Input">
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- Task List -->
+        <section>
+
+            <ul id="taskList">
+
+                <!-- Tasks will appear here using JavaScript -->
+
+            </ul>
+
+        </section>
+
+        <!-- Footer Buttons -->
+        <section class="footer-actions">
+
+            <button id="clearCompleted">
+                Clear Completed
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
